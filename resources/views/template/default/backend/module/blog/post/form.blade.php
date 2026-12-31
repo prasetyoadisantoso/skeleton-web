@@ -129,8 +129,7 @@
                                             @if ($type == 'edit')
                                             <option value="">{{$form['select_meta']}}</option>
                                             @foreach ($meta_select as $item)
-                                            <option value="{{$item->id}}" {{isset($meta->title) && $meta->name ==
-                                                $item->title ? "selected" : ""}}>{{$item->title}}</option>
+                                            <option value="{{$item->id}}" {{isset($meta->id) && $meta->id == $item->id ? "selected" : ""}}>{{$item->title}}</option>
                                             @endforeach
                                             @endif
 
@@ -150,8 +149,7 @@
                                             @if ($type == 'edit')
                                             <option value="">{{$form['select_opengraph']}}</option>
                                             @foreach ($opengraph_select as $item)
-                                            <option value="{{$item->id}}" {{isset($opengraph->title) && $opengraph->name
-                                                == $item->og_title ? "selected" : ""}}>{{$item->og_title}}</option>
+                                            <option value="{{$item->id}}" {{isset($opengraph->id) && $opengraph->id == $item->id ? "selected" : ""}}>{{$item->og_title}}</option>
                                             @endforeach
                                             @endif
                                         </select>
